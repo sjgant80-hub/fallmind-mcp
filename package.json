@@ -1,0 +1,28 @@
+{
+  "name": "@ai-native-solutions/fallmind-mcp",
+  "version": "1.0.0",
+  "description": "fallmind MCP server · stdio wrapper around @ai-native-solutions/fallmind-sdk",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "fallmind-mcp": "src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["fallmind", "mcp", "model-context-protocol", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallmind-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ai-native-solutions/fallmind-sdk": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
